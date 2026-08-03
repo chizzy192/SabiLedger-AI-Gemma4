@@ -18,7 +18,8 @@ def log_transaction(user_input):
         response = ollama.generate(
             model='batiai/gemma4-e2b:q4',
             system=SYSTEM_PROMPT,
-            prompt=user_input
+            prompt=user_input,
+            format="json"  # Enforces clean JSON output natively from Ollama
         )
         
         # 1. Capture the exact string from Gemma 4
@@ -50,7 +51,7 @@ def log_transaction(user_input):
 
 # Build updated Gradio UI with two output fields
 with gr.Blocks() as demo:
-    gr.Markdown("# 🇸🇳 SabiLedger AI — Offline Market Bookkeeping")
+    gr.Markdown("# SabiLedger AI — Offline Market Bookkeeping")
     
     with gr.Row():
         txt_input = gr.Textbox(label="Enter transaction (e.g., 'Customer buy shoes 40k')")
