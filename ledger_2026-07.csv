@@ -1,0 +1,5 @@
+id,timestamp,description,amount,transaction_type
+4,2026-07-20 21:35:59,Bought shoes,40000.0,debit
+3,2026-07-20 18:42:47,Clear balance,30000.0,debit
+2,2026-07-20 18:38:57,Supply motor parts,120000.0,credit
+1,2026-07-20 18:37:24,Shop rent,25000.0,debit
